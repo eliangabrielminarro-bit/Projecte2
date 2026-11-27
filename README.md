@@ -80,11 +80,11 @@
 **Breu explicació:**
 
 **Durant aquesta ultima sessió també he realitzat diferents exercicis en aquest cas han estat aquests 5:**
-**Exercici 1 Calculadora de preus**
-**Exercici 2 Funcions amb condicions**
-**Exercici 3 Funcions que criden altres funcions**
-**Exercici 4 Programa complet: servei tècnic**
-**Exercici 5 Reflexió Final**
+**Exercici 1 Calculadora de preus,**
+**Exercici 2 Funcions amb condicions,**
+**Exercici 3 Funcions que criden altres funcions,**
+**Exercici 4 Programa complet: servei tècnic,**
+**Exercici 5 Reflexió Final,**
 
 **Realitzar tots aquests exercicis m'ha servit per crear un menú interactiu amb diferents opcions algunes de les opcions són aquestes:**
 **1. Introduir una nova reparació**
