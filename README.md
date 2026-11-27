@@ -75,5 +75,20 @@
 **La forma de programar aquest exercici es exactament igual a la de l'exercici anterior amb l'unica diferencia de que he creat una altra variable anomenada  hi_ha_negatiu per fer que un cop finalitzi el bucle el programa detecte si hi havia algun nombre negatiu, bueno no es un bucle com a tal perque un cop introdueixes 10 nombres el programa finalitza i te informa de si hi havia algun nombre negatiu.**
 
 **Part practica:**
-**Al executar la terminal s'executa el programa i et demana introduir un nombre 10 vegades dona igual si es un nombre repetit  com he mencionat anteriorment al fianlitzar el programa este te informa de si hi havia un nombre negatiu.** 
+**Al executar la terminal s'executa el programa i et demana introduir un nombre 10 vegades dona igual si es un nombre repetit  com he mencionat anteriorment al finlitzar el programa este te informa de si hi havia un nombre negatiu.** 
 ## Ultima Sessió:
+**Breu explicació:**
+**Durant aquesta ultima sessió també he realitzat diferents exercicis en aquest cas han estat aquests 5:**
+**Exercici 1 Calculadora de preus**
+**Exercici 2 Funcions amb condicions**
+**Exercici 3 Funcions que criden altres funcions**
+**Exercici 4 Programa complet: servei tècnic**
+**Exercici 5 Reflexió Final**
+**Realitzar tots aquests exercicis m'ha servit per crear un menú interactiu amb diferents opcions algunes de les opcions són aquestes:**
+**1. Introduir una nova reparació**
+**2. Consultar el nombre de reparacions**
+**3. Consultar la facturació acumulada**
+**4. Sortir**
+
+
+
