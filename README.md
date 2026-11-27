@@ -78,12 +78,14 @@
 **Al executar la terminal s'executa el programa i et demana introduir un nombre 10 vegades dona igual si es un nombre repetit  com he mencionat anteriorment al finlitzar el programa este te informa de si hi havia un nombre negatiu.** 
 ## Ultima Sessió:
 **Breu explicació:**
+
 **Durant aquesta ultima sessió també he realitzat diferents exercicis en aquest cas han estat aquests 5:**
 **Exercici 1 Calculadora de preus**
 **Exercici 2 Funcions amb condicions**
 **Exercici 3 Funcions que criden altres funcions**
 **Exercici 4 Programa complet: servei tècnic**
 **Exercici 5 Reflexió Final**
+
 **Realitzar tots aquests exercicis m'ha servit per crear un menú interactiu amb diferents opcions algunes de les opcions són aquestes:**
 **1. Introduir una nova reparació**
 **2. Consultar el nombre de reparacions**
