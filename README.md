@@ -89,6 +89,3 @@
 **2. Consultar el nombre de reparacions**
 **3. Consultar la facturació acumulada**
 **4. Sortir**
-
-
-
