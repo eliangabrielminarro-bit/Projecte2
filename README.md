@@ -68,12 +68,12 @@
 **En aquest exercici he creat un nova variable anomenada nota i també he apres a fer servir els bucles per sortir del bucle faig servir la tecla -1, el programa també detecta automaticament si hi havia algun 10  o no hi havia cap.** 
 
 **Part practica:**
-**Al executar la terminal el programa et pregunta continuament (Introdueix una nota) per sortir del bucle com e mencionat anteriorment tens que posar -1 i si mentres estas executant el programa no hi ha cap 10 al finalitzar et sortira aquest misatge ("No hi ha cap 10") al contrari si hi ha algun 10 et sortira aquest altre ("Hi ha hagut alguna nota que té un 10") al finalitzar el bucle el programa te informará automaticament.
+**Al executar la terminal el programa et pregunta continuament (Introdueix una nota) per sortir del bucle com e mencionat anteriorment tens que posar -1 i si mentres estas executant el programa no hi ha cap 10 al finalitzar et sortira aquest misatge ("No hi ha cap 10") al contrari si hi ha algun 10 et sortira aquest altre ("Hi ha hagut alguna nota que té un 10") al finalitzar el bucle el programa te informará automaticament.**
 
 ## Exercici 4.3:
 **Part de programació:**
-**La forma de programar aquest exercici es exactament igual a la de l'exercici anterior amb l'unica diferencia de que he creat una altra variable anomenada  hi_ha_negatiu per fer que un cop finalitzi el bucle el programa detecte si hi havia algun nombre negatiu, bueno no es un bucle com a tal perque un cop introdueixes 10 nombres el programa finalitza i te informa de si hi havia algun nombre negatiu **
+**La forma de programar aquest exercici es exactament igual a la de l'exercici anterior amb l'unica diferencia de que he creat una altra variable anomenada  hi_ha_negatiu per fer que un cop finalitzi el bucle el programa detecte si hi havia algun nombre negatiu, bueno no es un bucle com a tal perque un cop introdueixes 10 nombres el programa finalitza i te informa de si hi havia algun nombre negatiu.**
 
 **Part practica:**
-**Al executar la terminal s'executa el programa i et demana introduir un nombre 10 vegades dona igual si es un nombre repetit  com he mencionat anteriorment al fianlitzar el programa este te informa de si hi havia un nombre negatiu. 
+**Al executar la terminal s'executa el programa i et demana introduir un nombre 10 vegades dona igual si es un nombre repetit  com he mencionat anteriorment al fianlitzar el programa este te informa de si hi havia un nombre negatiu.** 
 ## Ultima Sessió:
